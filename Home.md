@@ -19,16 +19,12 @@ _When starting, in the OnReady event, the system obtains the user's location thr
 
 ![image](https://user-images.githubusercontent.com/79316727/232568768-69b4cbd5-7348-4ff3-9538-107671c5f805.png)
 
-Em seguida algumas informações são tratadas antes da exibição, por meio da extension KelvinToCelciusExtension
+Em seguida, os dados fornecidos em Kelvin, pela api openweather são convertidos em Celcius, para exibição no padrão do Brasil, por meio da extension KelvinToCelciusExtension
 
-_Then some information is treated before display, through the extension KelvinToCelciusExtension_
+_Then, the data provided in Kelvin, by the openweather api, is converted into Celcius, for display in the Brazilian standard, through the extension KelvinToCelciusExtension__
 
-Em seguida, os dados fornecidos em Kelvin, pela api openweather são convertidos em Celcius, para exibição no padrão do Brasil.
+finalmente, a tela com as informações é montada em um webblock.
 
-_Then, the data provided in Kelvin, by the openweather api, is converted into Celcius, for display in the Brazilian standard._
-
-A tela com as informações é montada em um webblock.
-
-_The screen with the information is mounted on a webblock._
+_Finally, the screen with the information is mounted on a webblock._
 
 
