@@ -23,7 +23,7 @@ Em seguida, os dados fornecidos em Kelvin, pela api openweather são convertidos
 
 _Then, the data provided in Kelvin, by the openweather api, is converted into Celcius, for display in the Brazilian standard, through the extension KelvinToCelciusExtension__
 
-finalmente, a tela com as informações é montada em um webblock.
+Finalmente, a tela com as informações é montada em um webblock.
 
 _Finally, the screen with the information is mounted on a webblock._
 
