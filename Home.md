@@ -19,9 +19,13 @@ _When starting, in the OnReady event, the system obtains the user's location thr
 
 ![image](https://user-images.githubusercontent.com/79316727/232568768-69b4cbd5-7348-4ff3-9538-107671c5f805.png)
 
+Climatch API
+
+![image](https://user-images.githubusercontent.com/79316727/232573097-8df6ee2b-00c0-40a5-8a0f-8b9eb5f4e561.png)
+
 Em seguida, os dados fornecidos em Kelvin, pela api openweather são convertidos em Celcius, para exibição no padrão do Brasil, por meio da extension KelvinToCelciusExtension
 
-_Then, the data provided in Kelvin, by the openweather api, is converted into Celcius, for display in the Brazilian standard, through the extension KelvinToCelciusExtension__
+_Then, the data provided in Kelvin, by the openweather api, is converted into Celcius, for display in the Brazilian standard, through the extension KelvinToCelciusExtension_
 
 Finalmente, a tela com as informações é montada em um webblock.
 
